@@ -1,0 +1,186 @@
+/* Note: @import fonts ko layout.js ya globals.css mein rakhein behtar performance ke liye */
+
+.product-main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-inner {
+    width: 90%;
+    max-width: 1440px;
+    display: flex;
+    align-items: center;
+    gap: 0;
+    position: relative;
+}
+
+.product-img {
+    width: 65%;
+    height: 750px;
+    overflow: hidden;
+    border-radius: 4px;
+    position: relative;
+    z-index: 1;
+}
+
+/* Next.js Image component ke wrapper ke liye transition */
+.product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 2s cubic-bezier(0.15, 1, 0.3, 1);
+}
+
+.product-data {
+    width: 40%;
+    position: absolute;
+    right: 5%;
+    z-index: 10;
+}
+
+/* Z-Pattern logic for Next.js */
+.product-main:nth-child(even) .product-inner {
+    flex-direction: row-reverse;
+}
+
+.product-main:nth-child(even) .product-data {
+    left: 5%;
+    right: auto;
+}
+
+.product--main-card {
+    background: #ffffff;
+    padding: 80px 60px;
+    box-shadow: 0 50px 100px rgba(0,0,0,0.08);
+    border: 1px solid #f0f0f0;
+    position: relative;
+    transition: all 0.8s cubic-bezier(0.15, 1, 0.3, 1);
+}
+
+.product-inner:hover .product--main-card {
+    transform: translateY(-20px);
+}
+
+.pc-img {
+    width: 160px;
+    height: 160px;
+    margin: -120px auto 40px auto;
+    background: #fff;
+    padding: 15px;
+    border-radius: 50%;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 11;
+}
+
+.pc-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+
+.product-inner:hover .pc-img img {
+    transform: rotate(10deg) scale(1.1);
+}
+
+.pc-desc {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 36px;
+    font-weight: 900;
+    color: #000;
+    line-height: 1.1;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.pc-price {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #ff0000;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+    display: block;
+}
+
+.pc-data {
+    display: flex;
+    flex-direction: column;
+}
+
+.pc-buy-btn {
+    width: 100%;
+    margin-top: 30px;
+    padding: 18px 30px;
+    background-color: red;
+    color: #fff;
+    border: 1px solid #000;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.pc-buy-btn:hover {
+    background-color: rgb(122, 0, 0);
+}
+
+/* Decorative Background Numbers */
+.product-inner::after {
+    content: "01";
+    position: absolute;
+    bottom: -50px;
+    right: 0;
+    font-size: 250px;
+    font-weight: 900;
+    color: rgba(0,0,0,0.03);
+    z-index: -1;
+}
+
+/* --- Media Queries --- */
+
+@media (max-width: 1024px) {
+    .product-inner {
+        flex-direction: column !important;
+    }
+    .product-img {
+        width: 100%;
+        height: 500px;
+    }
+    .product-data {
+        width: 90%;
+        position: relative;
+        right: 0 !important;
+        left: 0 !important;
+        margin-bottom: 50px;
+    }
+    .product--main-card {
+        padding: 50px 30px;
+        margin-top: 50px;
+    }
+    .pc-desc {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .pc-buy-btn {
+        padding: 15px 20px;
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+}

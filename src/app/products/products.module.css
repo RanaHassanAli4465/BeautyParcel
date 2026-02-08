@@ -1,0 +1,91 @@
+.product-page-container {
+    width: 100%;
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f9f9f9; /* Halki background taake safaid box nazar aaye */
+}
+
+.product-card-wrapper {
+    width: 100%;
+    max-width: 500px; /* Box ki width limit */
+    padding: 20px;
+}
+
+.product--main-card {
+    background: #ffffff;
+    padding: 60px 40px 40px 40px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.05);
+    border: 1px solid #f0f0f0;
+    position: relative;
+    text-align: center;
+}
+
+/* Floating Image Style */
+.pc-img {
+    width: 140px;
+    height: 140px;
+    background: #fff;
+    padding: 10px;
+    border-radius: 50%;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    position: absolute;
+    top: -70px; /* Card ke oopar float karne ke liye */
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+}
+
+.pc-img img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+}
+
+.pc-desc {
+    font-family: 'Inter', sans-serif; /* Ya jo tumhara font hai */
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #000;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.pc-price-line {
+    width: 100%;
+    height: 1px;
+    background: #eee;
+    margin-bottom: 20px;
+}
+
+.pc-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ff0000;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.pc-buy-btn {
+    width: 100%;
+    padding: 18px;
+    background-color: #ff0000;
+    color: #fff;
+    border: 1px solid #000;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pc-buy-btn:hover {
+    background-color: #cc0000;
+}
