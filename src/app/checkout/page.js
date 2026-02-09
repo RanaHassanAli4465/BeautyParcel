@@ -11,7 +11,7 @@ function Checkout() {
     const [userData, setUserData] = useState({ name: '', address: '', phone: '' });
     const [isLoaded, setIsLoaded] = useState(false);
     
-    const baseURL = "http://localhost:5000";
+    const baseURL = "https://beauty-parcel-backend.vercel.app/";
 
     // Hydration fix
     useEffect(() => {

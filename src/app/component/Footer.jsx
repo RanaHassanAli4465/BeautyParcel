@@ -33,7 +33,7 @@ function Footer() {
                         <div className={styles['email-address']}>
                             <div className={styles['input-site']}>
                                 <input type="email" placeholder="Email-address" />
-                                <Link href="http://localhost:5000/signup">
+                                <Link href="https://beauty-parcel-backend.vercel.app/signup">
                                     <button type="button">Sign Up</button>
                                 </Link>
                             </div>

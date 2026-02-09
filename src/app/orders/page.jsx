@@ -7,7 +7,7 @@ function Orders() {
     const [orders, setOrders] = useState([]);
     const [loading, setLoading] = useState(true);
     const [isLoaded, setIsLoaded] = useState(false); // Hydration fix
-    const baseURL = "http://localhost:5000";
+    const baseURL = "https://beauty-parcel-backend.vercel.app/";
 
     useEffect(() => {
         setIsLoaded(true);

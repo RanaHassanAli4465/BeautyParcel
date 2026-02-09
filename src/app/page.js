@@ -21,7 +21,7 @@ export default function Home() {
     // 2. Add to Cart Logic
     const handleAddToCart = async (product) => {
         try {
-            const response = await fetch('http://localhost:5000/api/check-auth', {
+            const response = await fetch('https://beauty-parcel-backend.vercel.app/api/check-auth', {
                 method: 'GET',
                 headers: { 'Content-Type': 'application/json' },
                 credentials: 'include' 
@@ -34,7 +34,7 @@ export default function Home() {
                 alert("Added to cart! 🛒");
             } else {
                 alert("Please login first to shop! 😊");
-                window.location.href = "http://localhost:5000/login";
+                window.location.href = "https://beauty-parcel-backend.vercel.app/login";
             }
         } catch (error) {
             console.error("Auth error:", error);

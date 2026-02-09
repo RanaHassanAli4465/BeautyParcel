@@ -9,7 +9,7 @@ function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
     const [isLoggedIn, setIsLoggedIn] = useState(false);
     const dropdownRef = useRef(null);
-    const baseURL = "http://localhost:5000";
+    const baseURL = "https://beauty-parcel-backend.vercel.app/";
 
     const toggleDropdown = (e) => {
         e.stopPropagation();
@@ -45,7 +45,7 @@ function Navbar() {
                         </div>
                         <div className={styles['nav-acc']}>
                             {!isLoggedIn ? (
-                                <div><a href={`${baseURL}/login`}>Login</a></div>
+                                <div><a href={`https://beauty-parcel-backend.vercel.app/login`}>Login</a></div>
                             ) : (
                                 <div style={{color: 'green', fontWeight: 'bold'}}>Online</div>
                             )}

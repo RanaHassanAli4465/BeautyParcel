@@ -9,7 +9,7 @@ import styles from '../Home.module.css';
 function Cart() {
     const { cartItems, removeFromCart } = useCart();
     const [isLoaded, setIsLoaded] = useState(false);
-    const baseURL = "http://localhost:5000";
+    const baseURL = "https://beauty-parcel-backend.vercel.app/";
 
     useEffect(() => {
         setIsLoaded(true);
