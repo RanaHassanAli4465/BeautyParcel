@@ -8,7 +8,7 @@ function Products() {
     const [product, setProduct] = useState(null);
     const [btnText, setBtnText] = useState("Add to Cart");
     const { addToCart } = useCart();
-    const baseURL = "https://beauty-parcel-backend.vercel.app/";
+    const baseURL = "https://beauty-parcel-backend.vercel.app";
 
     useEffect(() => {
         fetch(`${baseURL}/api/product/default`)
